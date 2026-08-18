@@ -1,0 +1,235 @@
+html,
+body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    color: #333;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #111;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+.parallax {
+    position: relative;
+    min-height: 100vh;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center;
+    background-size: cover;
+    opacity: 0.88;
+}
+
+.parallax1 {
+    background-image: url("img_carro1.png");
+}
+
+.parallax2 {
+    background-image: url("img_carro2.jpg");
+}
+
+.parallax3 {
+    background-image: url("img_carro3.jpg");
+}
+
+.parallax4 {
+    background-image: url("img_carro4.jpg");
+}
+
+.parallax5 {
+    background-image: url("img_carro5.jfif");
+}
+
+.parallax6 {
+    background-image: url("img_carro6.jpg");
+}
+
+.caption {
+    position: absolute;
+    left: 0;
+    top: 50%;
+    width: 100%;
+    text-align: center;
+    transform: translateY(-50%);
+}
+
+.caption .border {
+    display: inline-block;
+    background-color: rgba(0, 0, 0, 0.90);
+    color: white;
+    padding: 20px 30px;
+    font-size: 25px;
+    font-weight: 600;
+    letter-spacing: 5px;
+    text-decoration: none;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    transition: all 0.3s ease;
+}
+
+.caption .border:hover {
+    background-color: #e50914;
+    color: white;
+    transform: scale(1.05);
+    border-color: #e50914;
+}
+
+.box {
+    color: #444;
+    background-color: #fff;
+    text-align: justify;
+    padding: 70px 12%;
+    line-height: 1.8;
+}
+
+.box h2 {
+    text-align: center;
+    color: #e50914;
+    letter-spacing: 2px;
+    margin-top: 0;
+    margin-bottom: 25px;
+    font-size: 28px;
+}
+
+.box p {
+    max-width: 1000px;
+    margin: 0 auto 20px;
+    font-size: 18px;
+}
+
+.box-dark {
+    background-color: #181818;
+    color: #ddd;
+}
+
+.box-dark h2 {
+    color: #ff3333;
+}
+
+.final-box {
+    padding-bottom: 80px;
+}
+
+.box a {
+    color: #e50914;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.box a:hover {
+    color: #ff3333;
+    text-decoration: underline;
+}
+
+.box iframe {
+    display: block;
+    width: 100%;
+    max-width: 1100px;
+    height: 450px;
+    margin: 30px auto 0;
+    border: none;
+    border-radius: 4px;
+}
+
+footer {
+    background-color: #080808;
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+footer h2 {
+    color: #e50914;
+    margin-top: 0;
+    margin-bottom: 10px;
+    font-size: 30px;
+    letter-spacing: 2px;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    margin: 30px 0;
+}
+
+.footer-links a {
+    position: relative;
+    color: white;
+    text-decoration: none;
+    font-size: 17px;
+    padding: 5px 0;
+    transition: all 0.3s ease;
+}
+
+.footer-links a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 2px;
+    background-color: #e50914;
+    transition: width 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: #e50914;
+}
+
+.footer-links a:hover::after {
+    width: 100%;
+}
+
+.copyright {
+    color: #777;
+    margin-top: 30px;
+    font-size: 14px;
+}
+
+@media screen and (max-width: 768px) {
+
+    .parallax {
+        min-height: 70vh;
+        background-attachment: scroll;
+    }
+
+    .caption .border {
+        padding: 16px 20px;
+        font-size: 18px;
+        letter-spacing: 3px;
+        max-width: 90%;
+    }
+
+    .box {
+        padding: 50px 8%;
+        text-align: left;
+    }
+
+    .box h2 {
+        font-size: 23px;
+    }
+
+    .box p {
+        font-size: 16px;
+        line-height: 1.7;
+    }
+
+    .footer-links {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    footer {
+        padding: 40px 20px;
+    }
+
+    .box iframe {
+        height: 350px;
+    }
+}
+
